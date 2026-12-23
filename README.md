@@ -1,2 +1,7 @@
-# car-loan-analyzer
-Car Loan Analyzer — Eleanor Ridge financial tool by Shimran Alam
+# Car Loan Analyzer
+
+Total interest on a car loan.
+
+Free personal tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
